@@ -82,6 +82,32 @@ Feel free to modify the CSS variables in the `:root` selector to customize color
 }
 ```
 
+## Additional Markdown Settings
+
+For a complete markdown experience, consider these related VS Code settings:
+
+```json
+{
+  // Preserve line breaks in markdown (GitHub-style)
+  "markdown.preview.breaks": true,
+
+  // Sync scrolling between editor and preview panes
+  "markdown.preview.scrollEditorWithPreview": true,
+  "markdown.preview.scrollPreviewWithEditor": true,
+
+  // Update links when files are moved
+  "markdown.updateLinksOnFileMove.enabled": "prompt",
+
+  // Smart URL pasting (converts URLs to formatted links)
+  "markdown.editor.pasteUrlAsFormattedLink.enabled": "smart"
+}
+```
+
+- **`markdown.preview.breaks`**: When `true`, preserves line breaks in paragraphs (GitHub-style). When `false`, requires two spaces at line end for breaks.
+- **`markdown.preview.scroll*`**: Keeps editor and preview panes synchronized when scrolling through long documents.
+- **`markdown.updateLinksOnFileMove.enabled`**: Automatically updates relative links when you move or rename markdown files.
+- **`markdown.editor.pasteUrlAsFormattedLink.enabled`**: Controls how URLs are pasted - `"smart"` creates formatted markdown links, `"always"` always formats, `"never"` pastes plain URLs.
+
 ## Troubleshooting
 
 **Styles not applying?**
