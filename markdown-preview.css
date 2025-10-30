@@ -1,0 +1,281 @@
+/* VS Code Markdown Preview - Enhanced Readability (Theme Adaptive) */
+
+:root {
+  /* Light theme colors */
+  --text-primary: #24292f;
+  --text-secondary: #656d76;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f8fa;
+  --border-color: #d0d7de;
+  --link-color: #0969da;
+  --heading-color: #1f2328;
+  --code-text: #24292f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark theme colors */
+    --text-primary: #e6edf3;
+    --text-secondary: #8b949e;
+    --bg-primary: #0d1117;
+    --bg-secondary: #161b22;
+    --border-color: #30363d;
+    --link-color: #58a6ff;
+    --heading-color: #e6edf3;
+    --code-text: #e6edf3;
+  }
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 2.5rem;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--heading-color);
+}
+
+h1 {
+  font-size: 1.875em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--border-color);
+  margin-top: 0;
+  margin-bottom: 0.75em;
+}
+
+h2 {
+  font-size: 1.4em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--border-color);
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+h4 {
+  font-size: 1em;
+}
+
+h5 {
+  font-size: 0.875em;
+}
+
+h6 {
+  font-size: 0.85em;
+  color: var(--text-secondary);
+}
+
+/* Paragraphs */
+p {
+  margin-top: 0;
+  margin-bottom: 0.85em;
+}
+
+/* Links */
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Code */
+code {
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+  font-size: 0.88em;
+  background-color: var(--bg-secondary);
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+  color: var(--code-text);
+}
+
+pre {
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+  padding: 0.75em;
+  overflow-x: auto;
+  line-height: 1.4;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  font-size: 0.85em;
+}
+
+/* Blockquotes */
+blockquote {
+  margin: 0 0 0.85em 0;
+  padding: 0 0.85em;
+  color: var(--text-secondary);
+  border-left: 0.25em solid var(--border-color);
+}
+
+blockquote> :first-child {
+  margin-top: 0;
+}
+
+blockquote> :last-child {
+  margin-bottom: 0;
+}
+
+/* Lists */
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 0.85em;
+  padding-left: 1.75em;
+}
+
+li {
+  margin: 0.3em 0;
+}
+
+li>p {
+  margin-top: 0.3em;
+  margin-bottom: 0.3em;
+}
+
+li+li {
+  margin-top: 0.3em;
+}
+
+/* Better spacing for nested lists */
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+  margin-top: 0.3em;
+  margin-bottom: 0.3em;
+}
+
+/* Tighter spacing for simple list items */
+li:has(> :only-child:not(p)) {
+  margin: 0.25em 0;
+}
+
+/* Horizontal Rule */
+hr {
+  height: 0.25em;
+  padding: 0;
+  margin: 1.25em 0;
+  background-color: var(--border-color);
+  border: 0;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 0.85em;
+  overflow: auto;
+}
+
+table th {
+  font-weight: 600;
+  padding: 0.5em 0.75em;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+}
+
+table td {
+  padding: 0.5em 0.75em;
+  border: 1px solid var(--border-color);
+}
+
+table tr {
+  background-color: var(--bg-primary);
+}
+
+table tr:nth-child(2n) {
+  background-color: var(--bg-secondary);
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.85em 0;
+}
+
+/* Task Lists */
+input[type="checkbox"] {
+  margin-right: 0.5em;
+}
+
+/* Strong and Emphasis */
+strong {
+  font-weight: 600;
+}
+
+em {
+  font-style: italic;
+}
+
+/* Inline code in headings */
+h1 code,
+h2 code,
+h3 code,
+h4 code,
+h5 code,
+h6 code {
+  font-size: 0.88em;
+}
+
+/* Better spacing between elements */
+h1+p,
+h2+p,
+h3+p,
+h4+p,
+h5+p,
+h6+p {
+  margin-top: 0;
+}
+
+h1+ul,
+h2+ul,
+h3+ul,
+h4+ul,
+h5+ul,
+h6+ul,
+h1+ol,
+h2+ol,
+h3+ol,
+h4+ol,
+h5+ol,
+h6+ol {
+  margin-top: 0.35em;
+}
+
+/* Slightly increase code block spacing */
+pre {
+  margin-top: 0.75em;
+  margin-bottom: 0.85em;
+}
+
+/* Inline code in lists */
+li code {
+  font-size: 0.86em;
+}
